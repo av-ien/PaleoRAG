@@ -1,0 +1,38 @@
+# macOS, editors
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Local Python and notebook files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# Datasets and retrieval indexes
+/data/raw/
+/data/interim/
+/data/processed/
+/data/indexes/
+
+# Weights, caches and local runs
+/models/
+/checkpoints/
+/.cache/
+/runs/
+wandb/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.faiss
