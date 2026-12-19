@@ -1,0 +1,63 @@
+{
+  "model": "paleorag",
+  "sample": "FP007",
+  "level": 50,
+  "retrieval_observation": "There are visible toe impressions, separation, and heel.",
+  "retrieved_sources": [
+    {
+      "id": "S3",
+      "doi": "10.7717/peerj.2059",
+      "section": "Abstract",
+      "text": "In two theropod trackways, heel position and the outer notch between toe impressions varied considerably between steps. A single heel shape or notch is an uncertain diagnostic character."
+    },
+    {
+      "id": "S4",
+      "doi": "10.7717/peerj.2059",
+      "section": "Conclusions",
+      "text": "An ornithopod trackway at Muenchehagen had narrow toe impressions and a rounded heel pad. Narrow toes alone therefore do not establish theropod affinity."
+    }
+  ],
+  "answers": {
+    "none": {
+      "answer": {
+        "label": "theropod",
+        "reason": "first image",
+        "sources": []
+      },
+      "context_source_ids": [],
+      "neighbor_ids": []
+    },
+    "text": {
+      "answer": {
+        "label": "theropod",
+        "reason": "a well-preserved fossil of a bird-like animal",
+        "sources": [
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S4"
+      ],
+      "neighbor_ids": []
+    },
+    "multimodal": {
+      "answer": {
+        "label": "theropod",
+        "reason": "a well-preserved fossil of a theropod can be identified from its morphology",
+        "sources": [
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S4"
+      ],
+      "neighbor_ids": [
+        "FP011",
+        "FP017",
+        "FP010"
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "model": "paleorag",
+  "sample": "FP007",
+  "level": 0,
+  "retrieval_observation": "White, rough, textured.",
+  "retrieved_sources": [
+    {
+      "id": "S3",
+      "doi": "10.7717/peerj.2059",
+      "section": "Abstract",
+      "text": "In two theropod trackways, heel position and the outer notch between toe impressions varied considerably between steps. A single heel shape or notch is an uncertain diagnostic character."
+    },
+    {
+      "id": "S2",
+      "doi": "10.1111/pala.12449",
+      "section": "Abstract",
+      "text": "For larger tracks, toe impression width helped distinguish the groups. Size and footprint proportions covary, so an isolated broad toe is weak evidence when scale is unknown."
+    }
+  ],
+  "answers": {
+    "none": {
+      "answer": {
+        "label": "theropod",
+        "reason": "a well-preserved fossil of a theropod that lived 160 million years ago",
+        "sources": []
+      },
+      "context_source_ids": [],
+      "neighbor_ids": []
+    },
+    "text": {
+      "answer": {
+        "label": "theropod",
+        "reason": "a well-preserved fossil of a group of dinosaurs",
+        "sources": [
+          "S2"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S2"
+      ],
+      "neighbor_ids": []
+    },
+    "multimodal": {
+      "answer": {
+        "label": "theropod",
+        "reason": "can be identified by the shape and size of the footprints",
+        "sources": [
+          "S2"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S2"
+      ],
+      "neighbor_ids": [
+        "FP017",
+        "FP012",
+        "FP011"
+      ]
+    }
+  }
+}

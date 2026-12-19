@@ -1,0 +1,64 @@
+{
+  "model": "paleorag",
+  "sample": "FP007",
+  "level": 75,
+  "retrieval_observation": "The fossil footprint is of a human foot.",
+  "retrieved_sources": [
+    {
+      "id": "S5",
+      "doi": "10.1098/rsos.260627",
+      "section": "Introduction",
+      "text": "Preservation, sediment properties and foot movement affect the visible footprint outline. Missing digit tips or an indistinct heel reduce the morphological evidence available for classification."
+    },
+    {
+      "id": "S2",
+      "doi": "10.1111/pala.12449",
+      "section": "Abstract",
+      "text": "For larger tracks, toe impression width helped distinguish the groups. Size and footprint proportions covary, so an isolated broad toe is weak evidence when scale is unknown."
+    }
+  ],
+  "answers": {
+    "none": {
+      "answer": {
+        "label": "theropod",
+        "reason": "first image",
+        "sources": []
+      },
+      "context_source_ids": [],
+      "neighbor_ids": []
+    },
+    "text": {
+      "answer": {
+        "label": "theropod",
+        "reason": "1000",
+        "sources": [
+          "S2",
+          "S2"
+        ]
+      },
+      "context_source_ids": [
+        "S5",
+        "S2"
+      ],
+      "neighbor_ids": []
+    },
+    "multimodal": {
+      "answer": {
+        "label": "theropod",
+        "reason": "can be classified as ornithopod",
+        "sources": [
+          "S2"
+        ]
+      },
+      "context_source_ids": [
+        "S5",
+        "S2"
+      ],
+      "neighbor_ids": [
+        "FP011",
+        "FP017",
+        "FP010"
+      ]
+    }
+  }
+}

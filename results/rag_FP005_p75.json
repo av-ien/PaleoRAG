@@ -1,0 +1,65 @@
+{
+  "model": "paleorag",
+  "sample": "FP005",
+  "level": 75,
+  "retrieval_observation": "Footprints are visible.",
+  "retrieved_sources": [
+    {
+      "id": "S5",
+      "doi": "10.1098/rsos.260627",
+      "section": "Introduction",
+      "text": "Preservation, sediment properties and foot movement affect the visible footprint outline. Missing digit tips or an indistinct heel reduce the morphological evidence available for classification."
+    },
+    {
+      "id": "S3",
+      "doi": "10.7717/peerj.2059",
+      "section": "Abstract",
+      "text": "In two theropod trackways, heel position and the outer notch between toe impressions varied considerably between steps. A single heel shape or notch is an uncertain diagnostic character."
+    }
+  ],
+  "answers": {
+    "none": {
+      "answer": {
+        "label": "theropod",
+        "reason": "first image of aropod",
+        "sources": []
+      },
+      "context_source_ids": [],
+      "neighbor_ids": []
+    },
+    "text": {
+      "answer": {
+        "label": "theropod",
+        "reason": "first image",
+        "sources": [
+          "S5",
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S5",
+        "S3"
+      ],
+      "neighbor_ids": []
+    },
+    "multimodal": {
+      "answer": {
+        "label": "theropod",
+        "reason": "classified as ornithopod",
+        "sources": [
+          "S5",
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S5",
+        "S3"
+      ],
+      "neighbor_ids": [
+        "FP014",
+        "FP017",
+        "FP011"
+      ]
+    }
+  }
+}

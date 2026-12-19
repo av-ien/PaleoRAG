@@ -1,0 +1,65 @@
+{
+  "model": "paleorag",
+  "sample": "FP012",
+  "level": 50,
+  "retrieval_observation": "The toe impressions, separation, heel and missing areas are visible.",
+  "retrieved_sources": [
+    {
+      "id": "S3",
+      "doi": "10.7717/peerj.2059",
+      "section": "Abstract",
+      "text": "In two theropod trackways, heel position and the outer notch between toe impressions varied considerably between steps. A single heel shape or notch is an uncertain diagnostic character."
+    },
+    {
+      "id": "S5",
+      "doi": "10.1098/rsos.260627",
+      "section": "Introduction",
+      "text": "Preservation, sediment properties and foot movement affect the visible footprint outline. Missing digit tips or an indistinct heel reduce the morphological evidence available for classification."
+    }
+  ],
+  "answers": {
+    "none": {
+      "answer": {
+        "label": "theropod",
+        "reason": "a well-preserved fossil of a theropod, with a robust body and a long tail, is one of the most well-known examples of dinosaurs, and is often used to study their",
+        "sources": []
+      },
+      "context_source_ids": [],
+      "neighbor_ids": []
+    },
+    "text": {
+      "answer": {
+        "label": "theropod",
+        "reason": "first image",
+        "sources": [
+          "S3",
+          "S5"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S5"
+      ],
+      "neighbor_ids": []
+    },
+    "multimodal": {
+      "answer": {
+        "label": "theropod",
+        "reason": "can be classified as ornithopod",
+        "sources": [
+          "S3",
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S5"
+      ],
+      "neighbor_ids": [
+        "FP007",
+        "FP018",
+        "FP005"
+      ]
+    }
+  }
+}

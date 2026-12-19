@@ -1,0 +1,63 @@
+{
+  "model": "paleorag",
+  "sample": "FP004",
+  "level": 0,
+  "retrieval_observation": "There are visible toe impressions, separation, heel and missing areas.",
+  "retrieved_sources": [
+    {
+      "id": "S3",
+      "doi": "10.7717/peerj.2059",
+      "section": "Abstract",
+      "text": "In two theropod trackways, heel position and the outer notch between toe impressions varied considerably between steps. A single heel shape or notch is an uncertain diagnostic character."
+    },
+    {
+      "id": "S5",
+      "doi": "10.1098/rsos.260627",
+      "section": "Introduction",
+      "text": "Preservation, sediment properties and foot movement affect the visible footprint outline. Missing digit tips or an indistinct heel reduce the morphological evidence available for classification."
+    }
+  ],
+  "answers": {
+    "none": {
+      "answer": {
+        "label": "theropod",
+        "reason": "can be identified by its long tail and bipedalism",
+        "sources": []
+      },
+      "context_source_ids": [],
+      "neighbor_ids": []
+    },
+    "text": {
+      "answer": {
+        "label": "theropod",
+        "reason": "first image",
+        "sources": [
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S5"
+      ],
+      "neighbor_ids": []
+    },
+    "multimodal": {
+      "answer": {
+        "label": "theropod",
+        "reason": "can be identified based on morphology",
+        "sources": [
+          "S3"
+        ]
+      },
+      "context_source_ids": [
+        "S3",
+        "S5"
+      ],
+      "neighbor_ids": [
+        "FP017",
+        "FP012",
+        "FP011"
+      ]
+    }
+  }
+}
